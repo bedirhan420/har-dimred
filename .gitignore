@@ -1,0 +1,33 @@
+# ---- Python / araçlar
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# ---- Yerel arşiv ve loglar (betik tarafından taşındı)
+arsiv/
+logs/
+*.log
+
+# ---- Büyük / yeniden üretilebilir ara çıktılar
+results*/.pipeline_cache/
+results*/cache/
+*.zip
+
+# ---- Veri: yalnızca uygulamanın kullandığı test kümesi repoya girer
+data/raw/train/
+
+# ---- MLflow (bilgisayara özgü mutlak yollar içerir; bulutta models/*.joblib kullanılır)
+mlflow.db
+mlruns/
+
+# ---- Modeller: yalnızca kayıtlı şampiyon
+models/*
+!models/har-best-model.joblib
+
+# ---- Gizli bilgiler
+.streamlit/secrets.toml
+.env

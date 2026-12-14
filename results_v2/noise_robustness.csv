@@ -1,0 +1,145 @@
+model,sigma,repeat,accuracy,reducer,n_components,max_abs_weight
+none (k=561) + svm,0.0,0,0.9582626399728538,none,561.0,
+none (k=561) + svm,0.01,0,0.9572446555819477,none,561.0,
+none (k=561) + svm,0.01,1,0.9572446555819477,none,561.0,
+none (k=561) + svm,0.01,2,0.9572446555819477,none,561.0,
+none (k=561) + svm,0.02,0,0.9518154054971157,none,561.0,
+none (k=561) + svm,0.02,1,0.9538513742789277,none,561.0,
+none (k=561) + svm,0.02,2,0.9569053274516457,none,561.0,
+none (k=561) + svm,0.05,0,0.9250084832032576,none,561.0,
+none (k=561) + svm,0.05,1,0.9300984051577876,none,561.0,
+none (k=561) + svm,0.05,2,0.9256871394638616,none,561.0,
+none (k=561) + svm,0.1,0,0.8839497794367153,none,561.0,
+none (k=561) + svm,0.1,1,0.8798778418730913,none,561.0,
+none (k=561) + svm,0.1,2,0.8754665761791652,none,561.0,
+none (k=561) + svm,0.2,0,0.8201560909399389,none,561.0,
+none (k=561) + svm,0.2,1,0.8164234815066169,none,561.0,
+none (k=561) + svm,0.2,2,0.8133695283338989,none,561.0,
+pca (k=200) + svm,0.0,0,0.9531727180183237,pca,200.0,
+pca (k=200) + svm,0.01,0,0.9562266711910418,pca,200.0,
+pca (k=200) + svm,0.01,1,0.9531727180183237,pca,200.0,
+pca (k=200) + svm,0.01,2,0.9528333898880217,pca,200.0,
+pca (k=200) + svm,0.02,0,0.9562266711910418,pca,200.0,
+pca (k=200) + svm,0.02,1,0.9518154054971157,pca,200.0,
+pca (k=200) + svm,0.02,2,0.9480827960637936,pca,200.0,
+pca (k=200) + svm,0.05,0,0.9385816084153377,pca,200.0,
+pca (k=200) + svm,0.05,1,0.9362063115032236,pca,200.0,
+pca (k=200) + svm,0.05,2,0.9324737020699015,pca,200.0,
+pca (k=200) + svm,0.1,0,0.9022734984730234,pca,200.0,
+pca (k=200) + svm,0.1,1,0.9012555140821175,pca,200.0,
+pca (k=200) + svm,0.1,2,0.8927723108245673,pca,200.0,
+pca (k=200) + svm,0.2,0,0.846284356973193,pca,200.0,
+pca (k=200) + svm,0.2,1,0.834068544282321,pca,200.0,
+pca (k=200) + svm,0.2,2,0.837801153715643,pca,200.0,
+ica (k=200) + svm,0.0,0,0.9569053274516457,ica,200.0,
+ica (k=200) + svm,0.01,0,0.9541907024092298,ica,200.0,
+ica (k=200) + svm,0.01,1,0.9541907024092298,ica,200.0,
+ica (k=200) + svm,0.01,2,0.9541907024092298,ica,200.0,
+ica (k=200) + svm,0.02,0,0.9504580929759077,ica,200.0,
+ica (k=200) + svm,0.02,1,0.9474041398031897,ica,200.0,
+ica (k=200) + svm,0.02,2,0.9453681710213777,ica,200.0,
+ica (k=200) + svm,0.05,0,0.9260264675941635,ica,200.0,
+ica (k=200) + svm,0.05,1,0.9229725144214456,ica,200.0,
+ica (k=200) + svm,0.05,2,0.9144893111638955,ica,200.0,
+ica (k=200) + svm,0.1,0,0.8822531387852053,ica,200.0,
+ica (k=200) + svm,0.1,1,0.8690193417034272,ica,200.0,
+ica (k=200) + svm,0.1,2,0.8676620291822192,ica,200.0,
+ica (k=200) + svm,0.2,0,0.8031896844248388,ica,200.0,
+ica (k=200) + svm,0.2,1,0.7869019341703427,ica,200.0,
+ica (k=200) + svm,0.2,2,0.7838479809976246,ica,200.0,
+lda (k=5) + svm,0.0,0,0.9613165931455717,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.01,0,0.7763827621309807,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.01,1,0.7726501526976587,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.01,2,0.7648456057007126,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.02,0,0.5904309467254836,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.02,1,0.5839837122497455,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.02,2,0.5758398371224974,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.05,0,0.3939599592806244,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.05,1,0.40074652188666443,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.05,2,0.40278249066847643,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.1,0,0.2992874109263658,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.1,1,0.3006447234475738,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.1,2,0.2999660671869698,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.2,0,0.2354937224295894,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.2,1,0.22056328469630132,lda,5.0,87.33058465109869
+lda (k=5) + svm,0.2,2,0.2344757380386834,lda,5.0,87.33058465109869
+lda_shrinkage (k=5) + svm,0.0,0,0.9657278588394977,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.01,0,0.9633525619273838,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.01,1,0.9674244994910078,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.01,2,0.9640312181879878,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.02,0,0.9613165931455717,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.02,1,0.9653885307091958,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.02,2,0.9630132337970818,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.05,0,0.9538513742789277,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.05,1,0.9572446555819477,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.05,2,0.9487614523243977,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.1,0,0.9246691550729556,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.1,1,0.9199185612487275,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.1,2,0.9202578893790295,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.2,0,0.829317950458093,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.2,1,0.833729216152019,lda_shrinkage,5.0,3.1322155504943674
+lda_shrinkage (k=5) + svm,0.2,2,0.8215134034611469,lda_shrinkage,5.0,3.1322155504943674
+lle (k=200) + svm,0.0,0,0.9491007804546997,lle,200.0,
+lle (k=200) + svm,0.01,0,0.9491007804546997,lle,200.0,
+lle (k=200) + svm,0.01,1,0.9501187648456056,lle,200.0,
+lle (k=200) + svm,0.01,2,0.9494401085850017,lle,200.0,
+lle (k=200) + svm,0.02,0,0.9484221241940957,lle,200.0,
+lle (k=200) + svm,0.02,1,0.9494401085850017,lle,200.0,
+lle (k=200) + svm,0.02,2,0.9494401085850017,lle,200.0,
+lle (k=200) + svm,0.05,0,0.9453681710213777,lle,200.0,
+lle (k=200) + svm,0.05,1,0.9470648116728877,lle,200.0,
+lle (k=200) + svm,0.05,2,0.9474041398031897,lle,200.0,
+lle (k=200) + svm,0.1,0,0.9423142178486597,lle,200.0,
+lle (k=200) + svm,0.1,1,0.9440108585001696,lle,200.0,
+lle (k=200) + svm,0.1,2,0.9416355615880556,lle,200.0,
+lle (k=200) + svm,0.2,0,0.9114353579911775,lle,200.0,
+lle (k=200) + svm,0.2,1,0.9195792331184255,lle,200.0,
+lle (k=200) + svm,0.2,2,0.9151679674244995,lle,200.0,
+autoencoder (k=200) + svm,0.0,0,0.9395995928062436,autoencoder,200.0,
+autoencoder (k=200) + svm,0.01,0,0.9379029521547336,autoencoder,200.0,
+autoencoder (k=200) + svm,0.01,1,0.9389209365456397,autoencoder,200.0,
+autoencoder (k=200) + svm,0.01,2,0.9392602646759416,autoencoder,200.0,
+autoencoder (k=200) + svm,0.02,0,0.9375636240244316,autoencoder,200.0,
+autoencoder (k=200) + svm,0.02,1,0.9379029521547336,autoencoder,200.0,
+autoencoder (k=200) + svm,0.02,2,0.9402782490668476,autoencoder,200.0,
+autoencoder (k=200) + svm,0.05,0,0.9324737020699015,autoencoder,200.0,
+autoencoder (k=200) + svm,0.05,1,0.9324737020699015,autoencoder,200.0,
+autoencoder (k=200) + svm,0.05,2,0.9348489989820156,autoencoder,200.0,
+autoencoder (k=200) + svm,0.1,0,0.9093993892093655,autoencoder,200.0,
+autoencoder (k=200) + svm,0.1,1,0.9080420766881574,autoencoder,200.0,
+autoencoder (k=200) + svm,0.1,2,0.9131319986426875,autoencoder,200.0,
+autoencoder (k=200) + svm,0.2,0,0.8449270444519851,autoencoder,200.0,
+autoencoder (k=200) + svm,0.2,1,0.839497794367153,autoencoder,200.0,
+autoencoder (k=200) + svm,0.2,2,0.837122497455039,autoencoder,200.0,
+tsne (k=3) + svm,0.0,0,0.836104513064133,tsne,3.0,
+tsne (k=3) + svm,0.01,0,0.835425856803529,tsne,3.0,
+tsne (k=3) + svm,0.01,1,0.835765184933831,tsne,3.0,
+tsne (k=3) + svm,0.01,2,0.836104513064133,tsne,3.0,
+tsne (k=3) + svm,0.02,0,0.833389888021717,tsne,3.0,
+tsne (k=3) + svm,0.02,1,0.836104513064133,tsne,3.0,
+tsne (k=3) + svm,0.02,2,0.837122497455039,tsne,3.0,
+tsne (k=3) + svm,0.05,0,0.8347472005429251,tsne,3.0,
+tsne (k=3) + svm,0.05,1,0.837801153715643,tsne,3.0,
+tsne (k=3) + svm,0.05,2,0.835086528673227,tsne,3.0,
+tsne (k=3) + svm,0.1,0,0.831693247370207,tsne,3.0,
+tsne (k=3) + svm,0.1,1,0.835425856803529,tsne,3.0,
+tsne (k=3) + svm,0.1,2,0.831014591109603,tsne,3.0,
+tsne (k=3) + svm,0.2,0,0.8238887003732609,tsne,3.0,
+tsne (k=3) + svm,0.2,1,0.823210044112657,tsne,3.0,
+tsne (k=3) + svm,0.2,2,0.8150661689854088,tsne,3.0,
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.0,0,0.9660671869697998,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.01,0,0.9657278588394977,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.01,1,0.9657278588394977,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.01,2,0.9667458432304038,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.02,0,0.9640312181879878,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.02,1,0.9650492025788938,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.02,2,0.9653885307091958,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.05,0,0.9586019681031558,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.05,1,0.9575839837122497,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.05,2,0.9562266711910418,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.1,0,0.9290804207668816,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.1,1,0.9304377332880895,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.1,2,0.9273837801153716,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.2,0,0.846284356973193,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.2,1,0.8513742789277231,champion,,3.1322155504943674
+ŞAMPİYON: LinearDiscriminantAnalysis (büzülmeli) + MLPClassifier,0.2,2,0.8388191381065491,champion,,3.1322155504943674

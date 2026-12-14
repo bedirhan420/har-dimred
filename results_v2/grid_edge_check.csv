@@ -1,0 +1,11 @@
+what,grid,n_runs,share_at_max,share_at_min,warning
+knn:clf__n_neighbors,"[3, 5, 11, 21, 41]",175,0.4514285714285714,0.10285714285714286,
+naive_bayes:clf__var_smoothing,"[1e-09, 1e-06, 0.001, 0.01, 0.1]",175,0.13142857142857142,0.24,
+decision_tree:clf__max_depth,"[5, 10, 20, None]",175,0.0,0.14285714285714285,
+logistic_regression:clf__C,"[0.01, 0.1, 1, 10, 100]",175,0.22285714285714286,0.24,
+ann:clf__alpha,"[0.0001, 0.01, 0.1]",175,0.4228571428571429,0.3142857142857143,
+svm:clf__C,"[1, 10, 100]",175,0.18857142857142858,0.4514285714285714,
+autoencoder:n_components,"[5, 10, 20, 50, 100, 150, 200]",6,0.6666666666666666,0.0,ust sinirda - izgarayi genislet
+ica:n_components,"[5, 10, 20, 50, 100, 150, 200]",6,0.5,0.0,ust sinirda - izgarayi genislet
+lle:n_components,"[5, 10, 20, 50, 100, 150, 200]",6,0.5,0.0,ust sinirda - izgarayi genislet
+pca:n_components,"[5, 10, 20, 50, 100, 150, 200]",6,0.6666666666666666,0.0,ust sinirda - izgarayi genislet

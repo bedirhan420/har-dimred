@@ -1,0 +1,43 @@
+# Tüm deney parametreleri tek yerde: kod değişmeden koşullar değiştirilebilir.
+data:
+  dir: data/raw            # data/raw/train/X_train.txt ... data/raw/test/X_test.txt (düz düzen de desteklenir)
+  subject_train: train/subject_train.txt   # doluysa CV denek-ayrık (StratifiedGroupKFold); null -> klasik StratifiedKFold
+  subject_test: test/subject_test.txt
+  labels: [WALKING, WALKING_UPSTAIRS, WALKING_DOWNSTAIRS, SITTING, STANDING, LAYING]
+
+cleaning:                  # eğitim verisine göre belirlenir, teste aynen uygulanır
+  drop_constant: false     # sabit öznitelikler zaten pipeline içinde (VarianceThreshold) atılır; dağıtımda ham 561 sütun kabul edilir
+  drop_duplicates: true    # eğitimdeki birebir aynı satırları at
+  corr_threshold: 0.99     # yalnızca raporlanır (PCA vb. zaten halleder)
+
+experiment:
+  name: har-dimred
+  seeds: [0, 1, 2, 3, 4]
+  cv_folds: 5
+  scoring: f1_macro
+  n_jobs: -1
+  results_dir: results_v2          # yeni koşu; eski sonuçlar results/ altında kalır
+  n_components: [5, 10, 20, 50, 100, 150, 200]   # PCA/ICA/LLE/Autoencoder; LDA otomatik C-1=5. PCA'da 100 bileşen varyansın %94,9'u, 179 bileşen %99'u
+  # n_components_by_reducer: {lle: [5, 10, 20, 50, 100]}   # isteğe bağlı indirgeyiciye özel liste
+  tsne_components: [2, 3]           # t-SNE (barnes_hut) en fazla 3 boyut destekler
+  # tsne = dağıtılabilir (inductive); tsne_transductive = eğitim+test birlikte gömme (yalnızca karşılaştırma için)
+  tsne_perplexity: 30
+  subsample_train: null             # hızlı duman testi için örn. 1500
+
+reducers: [none, pca, ica, lda, lda_shrinkage, lle, autoencoder, tsne, tsne_transductive]
+models:   [knn, naive_bayes, decision_tree, logistic_regression, ann, svm]
+
+reducer_options:             # indirgeyici hiperparametreleri (yakınsama adaleti için)
+  autoencoder: {max_iter: 1000, n_iter_no_change: 15, hidden: 128}
+
+selection:                 # dağıtılacak şampiyonun seçimi (yalnızca eğitim verisi; test kullanılmaz)
+  cv_tolerance: 0.01       # ÇD skoru en iyinin en fazla 1 puan altındaki konfigürasyonlar aday olur
+  noise_sigma: 0.05        # adaylar doğrulama katına bu gürültü eklenerek yeniden puanlanır; 0 = yalnızca ÇD skoru
+  noise_repeats: 3
+
+mlflow:
+  enabled: true
+  tracking_uri: sqlite:///mlflow.db
+  experiment_name: har-dimred-v2
+  registered_model_name: har-best-model
+  alias: champion
