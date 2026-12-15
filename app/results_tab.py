@@ -14,6 +14,12 @@ METRIC_LABELS = {
 }
 
 
+REDUCER_NAMES = {"none": "Orijinal veri", "pca": "PCA", "ica": "ICA", "lda": "LDA", "lda_shrinkage": "Büzülmeli LDA",
+                 "lle": "LLE", "autoencoder": "Otokodlayıcı", "tsne": "t-SNE", "tsne_transductive": "t-SNE (transdüktif)"}
+MODEL_NAMES = {"knn": "KNN", "naive_bayes": "Naive Bayes", "decision_tree": "Karar ağacı", "logistic_regression": "Lojistik regresyon",
+               "ann": "Yapay sinir ağı (YSA)", "svm": "SVM", "random_forest": "Rastgele orman", "adaboost": "AdaBoost"}
+
+
 @st.cache_data
 def _load_csv(path: str) -> pd.DataFrame:
     return pd.read_csv(path)
@@ -81,14 +87,20 @@ def render_results_tab(default_results_dir: str = "results") -> None:
         if len(m):
             champ, champ_label = m.iloc[0], "Şampiyon (ÇD + gürültü)"
 
-    k1, k2, k3, k4, k5 = st.columns(5)
-    k1.metric(champ_label, f"{champ['reducer'].upper()} + {champ['model'].upper()}", f"k = {int(champ['n_components'])}")
+    # Şampiyonun adı ayrı bir satırda: metrik kartına sığmayıp "LDA_SHRINK…" diye kesiliyordu
+    red_name = REDUCER_NAMES.get(champ["reducer"], champ["reducer"])
+    mod_name = MODEL_NAMES.get(champ["model"], champ["model"])
+    st.caption(champ_label)
+    st.markdown(f"### {red_name} ({int(champ['n_components'])} bileşen) + {mod_name}")
+
+    k2, k3, k4, k5 = st.columns(4)
     if "cv_score_mean" in champ:
-        k2.metric("Eğitim CV (F1)", f"{champ['cv_score_mean']:.4f}")
-    k3.metric("Test F1-Macro", f"{champ['f1_macro_mean']:.4f}")
-    k4.metric("Test Doğruluğu", f"%{champ['accuracy_mean'] * 100:.2f}")
+        k2.metric("Eğitim ÇD (makro F1)", f"{champ['cv_score_mean']:.4f}")
+    k3.metric("Test makro F1", f"{champ['f1_macro_mean']:.4f}")
+    k4.metric("Test doğruluğu", f"%{champ['accuracy_mean'] * 100:.2f}")
     if "subject_acc_min_mean" in champ:
-        k5.metric("En Zorlu Denek", f"%{champ['subject_acc_min_mean'] * 100:.2f}", f"Eğitim: {champ['fit_time_s_mean']:.2f}s")
+        k5.metric("En zorlu denek", f"%{champ['subject_acc_min_mean'] * 100:.2f}", f"Eğitim: {champ['fit_time_s_mean']:.2f} sn",
+                  delta_color="off")
 
     st.divider()
 
